@@ -284,3 +284,7 @@ Entry format:
 - Undo: before values were empty for all 71 (checked earlier in this session).
 - 3 titles remain over 60 characters because the full product name is that long. Google will truncate them.
 - Verified on sample product pages (see live check below).
+
+## 2026-12-12 — Decision: leave Rank Math alone
+- User decision: Rank Math (free 1.0.284 and Pro 3.0.126) stays as it is. Not removed, not activated.
+- Yoast SEO 29.0 remains the active SEO plugin.
