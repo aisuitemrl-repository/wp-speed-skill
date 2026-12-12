@@ -328,3 +328,10 @@ Entry format:
 ## 2026-12-12 — XStore theme schema check (read-only)
 - Product page HTML: no schema.org microdata (no itemtype, no itemprop). XStore scripts reference schema.org only as URLs. The theme does not appear to output Product markup.
 - XStore theme options are not readable via REST. Checking them needs wp-admin (Chrome prompt).
+
+## 2026-12-12 — XStore and Yoast schema settings (user check via Chrome, read-only)
+- XStore Theme Options search: "schema", "structured data", "rich snippets", "microdata", "JSON-LD" all returned no results. No schema option in XStore.
+- Yoast > Search Appearance > Content Types > Products: Schema page type = "Web Page (default)". Show products in search results = on. Not changed.
+- Conclusion: neither setting explains the missing Product schema. Yoast's page-type setting affects the WebPage node only.
+- Likely cause: a plugin filter removing WooCommerce Product JSON-LD. Candidates: facebook-for-woocommerce 3.7.9, google-listings-and-ads 3.12.0, woocommerce-google-analytics-integration 2.5.1, webappick woo-feed 8.0.32 / pro 8.0.21.
+- Not changed. Next step needs approval: test on a Cloudways clone or staging, one candidate plugin at a time.
