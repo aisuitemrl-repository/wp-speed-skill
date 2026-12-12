@@ -241,3 +241,12 @@ Entry format:
 - Tag archive `/product-tag/mobile-accessories/`: HTTP 200, 2.37 s. `<title>`: "Mobile Accessories Archives - The Mobile Accessories - Philips". No meta description.
 - Homepage H1: "Cables for Fast Charging and Data Synchronization". Homepage topics seen: travel adapters, GaN chargers, power banks, cables.
 - No changes made to the live site. Waiting for approval of the proposed title, description, and archive noindex.
+
+## 2026-12-12 — Homepage SEO title and description applied (Yoast)
+- Target: homepage = static page ID 11 (slug home-philips-accesories). Yoast fields `_yoast_wpseo_title` and `_yoast_wpseo_metadesc` set via REST on the page.
+- Undo values (before): title "" and metadesc "" (both were empty; the site used the Yoast template before).
+- New title: "Buy Philips Chargers & Cables | The Mobile Accessories - Philips"
+- New description: "Buy Philips GaN chargers, data cables, charging cables, power banks and travel adapters online in India. Official store with secure checkout."
+- Verified on live homepage: `<title>` and `<meta name="description">` show the new text.
+- Not changed: page H1/content, the "Accesories" spelling in page content (if any), the tag archive, Rank Math.
+- Next (needs approval): tag archive title and noindex.
