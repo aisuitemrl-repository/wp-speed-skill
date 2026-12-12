@@ -233,3 +233,11 @@ Entry format:
 - Server header observed from Claude: `cloudflare` (the CDN in front of the site).
 
 **Pending (user):** Site Health > Info > Server (PHP version, memory limit). Cloudways console for the application's PHP version and error logs.
+
+## 2026-12-12 — SEO state check after Yoast activation (read-only)
+- Yoast SEO `wordpress-seo` 29.0: active. Rank Math free and Pro: inactive (activation fails on CTX Feed Pro conflict).
+- Homepage `/`: HTTP 200, 4.45 s. `<title>`: "Home Philips Accesories - The Mobile Accessories - Philips". No meta description.
+- Spelling "Accesories" appears in the live title (3 occurrences across the homepage HTML); source not yet identified (site title / Yoast template).
+- Tag archive `/product-tag/mobile-accessories/`: HTTP 200, 2.37 s. `<title>`: "Mobile Accessories Archives - The Mobile Accessories - Philips". No meta description.
+- Homepage H1: "Cables for Fast Charging and Data Synchronization". Homepage topics seen: travel adapters, GaN chargers, power banks, cables.
+- No changes made to the live site. Waiting for approval of the proposed title, description, and archive noindex.
