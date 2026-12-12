@@ -262,3 +262,11 @@ Entry format:
 - Yoast term SEO fields (title, noindex) are not exposed by the WP REST API on this site. Checked: term REST record has only b2bking meta; yoast/v1 is read-only. Not changed by API.
 - Steps for user in wp-admin: Products > Tags > Mobile Accessories > Yoast SEO section: SEO title "Mobile Accessories | The Mobile Accessories - Philips®", meta robots noindex = yes, Update.
 - Status: pending user action. Verify live page after.
+
+## 2026-12-12 — Tag archive title and noindex applied (done by user in Chrome, verified by Claude)
+- Product tag "Mobile Accessories" (term 203) edited in wp-admin via Claude in Chrome (user-run prompt).
+- Yoast SEO title: "Mobile Accessories | The Mobile Accessories - Philips®"
+- Yoast "Allow search engines to show this content?" = No (noindex). Slug, name, description unchanged.
+- Verified live at /product-tag/mobile-accessories/: `<title>` matches; `<meta name='robots' content='noindex, follow'>` present. HTTP 200.
+- Other tags and products not touched.
+- Note: Yoast's label for the noindex control is "Allow search engines to show this content in search results?" in this version.
