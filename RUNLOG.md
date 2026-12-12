@@ -199,3 +199,23 @@ Entry format:
 **Smush progress:** not visible via REST. Plugin status check returned HTTP 200.
 
 **Pending:** user to confirm the cancel and report Smush's progress count.
+
+---
+
+## 2026-12-12 · philipsaccessories.in · SEO: Rank Math installed, activation failed
+
+**Diagnosis from live pages (read-only):**
+- Homepage title: "The Mobile Accessories – Philips" (brand only, no product words).
+- Homepage has **no meta description tag**, so Google builds the snippet from page text (the keyword list seen in search).
+- Tag archive `/product-tag/mobile-accessories/` title is duplicated: "Mobile Accessories – The Mobile Accessories – Philips". It's a thin archive page that appears in search.
+- Canonical tags fine. Homepage has two `<h1>` elements.
+- Site title (WP settings): "The Mobile Accessories - Philips", no tagline. Front page is page ID 11.
+- No SEO plugin active before this work (only Site Kit and Insert Headers and Footers).
+
+**Rank Math:**
+- User reported installing and activating Rank Math Pro. REST showed both `seo-by-rank-math` (1.0.284) and `seo-by-rank-math-pro` (3.0.126) **inactive**.
+- Activation attempt via REST for the free plugin returned **HTTP 500** with an empty body (PHP error during activation). Pro was not attempted, since it needs the free plugin active.
+- Homepage still HTTP 200 (about 2.4 s total) after the failed attempt.
+- No further retries, to avoid adding load.
+
+**Pending (user):** activate Rank Math free in wp-admin and copy any error message; otherwise ask Nestify for the PHP error log. Then draft and approve homepage title and description before setting them.
