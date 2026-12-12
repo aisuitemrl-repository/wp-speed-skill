@@ -277,3 +277,10 @@ Entry format:
 - Homepage 200 in 2.5 s; wp-login.php 200 in 1.7 s (no overload seen at this moment).
 - WebP check on 5 sample JPEG uploads (2026/05 and 2026/11): no .webp files exist (404 on `file.jpg.webp`), and Accept: image/webp returns the original JPEG. Local WebP is not serving WebP for these files.
 - Not changed: no plugin updates, no Redis enablement, no Rank Math removal, no Smush changes. These need wp-admin (or Chrome) and user approval.
+
+## 2026-12-12 — Product SEO titles and descriptions applied (71 published products)
+- Source: seo/product_seo_proposal.csv (full product names, model codes removed, no mid-phrase cuts).
+- Method: Yoast fields `_yoast_wpseo_title` and `_yoast_wpseo_metadesc` written via REST on each product (71/71 confirmed in response).
+- Undo: before values were empty for all 71 (checked earlier in this session).
+- 3 titles remain over 60 characters because the full product name is that long. Google will truncate them.
+- Verified on sample product pages (see live check below).
