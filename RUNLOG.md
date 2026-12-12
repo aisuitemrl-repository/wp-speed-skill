@@ -324,3 +324,7 @@ Entry format:
   - /cart/ HTTP 200. /checkout/ HTTP 302 (anonymous request, empty cart session; not a test of the real checkout).
 - Not done: test order, add-to-cart test in a real session. Recommend testing with a real browser session.
 - Product schema cause remains open.
+
+## 2026-12-12 — XStore theme schema check (read-only)
+- Product page HTML: no schema.org microdata (no itemtype, no itemprop). XStore scripts reference schema.org only as URLs. The theme does not appear to output Product markup.
+- XStore theme options are not readable via REST. Checking them needs wp-admin (Chrome prompt).
