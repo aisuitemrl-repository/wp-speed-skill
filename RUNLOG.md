@@ -288,3 +288,11 @@ Entry format:
 ## 2026-12-12 — Decision: leave Rank Math alone
 - User decision: Rank Math (free 1.0.284 and Pro 3.0.126) stays as it is. Not removed, not activated.
 - Yoast SEO 29.0 remains the active SEO plugin.
+
+## 2026-12-12 — Branded SERP check against ideal setup (read-only)
+- Organization schema on homepage: present, name and logo set. No sameAs (social links are on the page but not in the schema).
+- Social links on the page: Facebook and Instagram (mobileaccessoriesphilips) present. A YouTube link points to @PhilipsFlashlights (the other store's channel). Needs review before it is added to sameAs.
+- Product pages: no Product schema (no offers, price, availability, or rating). Breadcrumb and WebPage schema present. This blocks product rich results and shopping cards.
+- google-listings-and-ads 3.12.0 is active. Merchant Center connection status not checked.
+- Sitelinks are chosen by Google; not controlled by Yoast.
+- Not changed.
