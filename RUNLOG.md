@@ -250,3 +250,9 @@ Entry format:
 - Verified on live homepage: `<title>` and `<meta name="description">` show the new text.
 - Not changed: page H1/content, the "Accesories" spelling in page content (if any), the tag archive, Rank Math.
 - Next (needs approval): tag archive title and noindex.
+
+## 2026-12-12 — Registered symbol added to homepage SEO fields
+- Per user request, "Philips" now carries ® in both fields (matches the flashlight SERP style).
+- Title: "Buy Philips® Chargers & Cables | The Mobile Accessories - Philips®"
+- Description: "Buy Philips® GaN chargers, data cables, charging cables, power banks and travel adapters online in India. Official store with secure checkout."
+- Verified on live homepage. Previous values (for undo): title "Buy Philips Chargers & Cables | The Mobile Accessories - Philips"; description without ®.
