@@ -312,3 +312,15 @@ Entry format:
 - Product pages reference B2BKing 54 times (price table and hooks in the markup).
 - B2B account page exists (page id 4852, b2b-account). It would stop working if B2BKing is off.
 - Not changed. Waiting for approval. Plan: take a Cloudways backup, disable both B2BKing plugins, then test product price, add to cart, checkout (test order), and product schema on a product page.
+
+## 2026-12-12 — B2BKing deactivated (approved by user after Cloudways backup)
+- Backup: user reports Cloudways manual backup completed before this change (not verified by Claude).
+- Deactivated via REST: b2bking-wholesale-for-woocommerce/b2bking (B2BKing Core 4.7.10) and b2bking/b2bking (B2BKing Pro 5.6.10). Both now inactive.
+- Post-change checks (live, no test order):
+  - Homepage HTTP 200, 5.3 s (earlier 2.5-4.5 s; single sample, variable).
+  - Product page HTTP 200, 2.4 s, prices present (41 rupee markers).
+  - Product schema: still NOT present. B2BKing was not the cause.
+  - /b2b-account/ HTTP 200 (still loads as a page).
+  - /cart/ HTTP 200. /checkout/ HTTP 302 (anonymous request, empty cart session; not a test of the real checkout).
+- Not done: test order, add-to-cart test in a real session. Recommend testing with a real browser session.
+- Product schema cause remains open.
