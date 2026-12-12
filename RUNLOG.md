@@ -303,3 +303,12 @@ Entry format:
 - Price markup exists in HTML (woocommerce-Price classes), so prices are in the page but not in schema.
 - Plugins active that could affect schema: woocommerce 11.2.3, b2bking 4.7.10 (wholesale, has a price-table feature), facebook-for-woocommerce 3.7.9, webappick woo-feed 8.0.32. No Yoast WooCommerce add-on is installed.
 - Cause not confirmed. Next: find which plugin/theme removes or blocks Product schema (B2BKing and XStore are the likely candidates).
+
+## 2026-12-12 — B2BKing: impact assessment before disabling (read-only)
+- Two B2BKing plugins are active: b2bking-wholesale-for-woocommerce 4.7.10 and b2bking 5.6.10.
+- Users (15): 11 customer, 3 administrator, 1 shop_manager. No B2B or wholesale roles.
+- Products (71 published): no non-empty B2BKing rule meta. Categories: no B2B rule meta in the list checked.
+- Homepage loads B2BKing assets on every page: public.min.js 110 KB, style.min.css 15 KB.
+- Product pages reference B2BKing 54 times (price table and hooks in the markup).
+- B2B account page exists (page id 4852, b2b-account). It would stop working if B2BKing is off.
+- Not changed. Waiting for approval. Plan: take a Cloudways backup, disable both B2BKing plugins, then test product price, add to cart, checkout (test order), and product schema on a product page.
