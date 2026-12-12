@@ -256,3 +256,9 @@ Entry format:
 - Title: "Buy Philips® Chargers & Cables | The Mobile Accessories - Philips®"
 - Description: "Buy Philips® GaN chargers, data cables, charging cables, power banks and travel adapters online in India. Official store with secure checkout."
 - Verified on live homepage. Previous values (for undo): title "Buy Philips Chargers & Cables | The Mobile Accessories - Philips"; description without ®.
+
+## 2026-12-12 — Tag archive title and noindex: blocked on REST, user action needed
+- Target: product tag "Mobile Accessories" (term id 203, 28 products, /product-tag/mobile-accessories/).
+- Yoast term SEO fields (title, noindex) are not exposed by the WP REST API on this site. Checked: term REST record has only b2bking meta; yoast/v1 is read-only. Not changed by API.
+- Steps for user in wp-admin: Products > Tags > Mobile Accessories > Yoast SEO section: SEO title "Mobile Accessories | The Mobile Accessories - Philips®", meta robots noindex = yes, Update.
+- Status: pending user action. Verify live page after.
