@@ -270,3 +270,10 @@ Entry format:
 - Verified live at /product-tag/mobile-accessories/: `<title>` matches; `<meta name='robots' content='noindex, follow'>` present. HTTP 200.
 - Other tags and products not touched.
 - Note: Yoast's label for the noindex control is "Allow search engines to show this content in search results?" in this version.
+
+## 2026-12-12 — "Do the rest" pass: read-only checks
+- Plugin inventory (REST): 46 plugins. Active list includes redis-cache 3.0.0, wp-smush-pro 3.16.9, breeze 2.6.7, wordpress-seo 29.0, elementor 4.4.3, woocommerce 11.2.3, pro-elements 3.31.2, et-core-plugin 5.7.6, pagespeed 1.2.2. Inactive: autoptimize 3.1.17, object-cache-pro 1.26.1, webp-converter-for-media 6.7.2, rank-math 1.0.284 and pro 3.0.126, and several WP All Import/Export add-ons.
+- Active theme: xstore-child 1.0 (parent XStore). REST does not report update availability; updates need wp-admin.
+- Homepage 200 in 2.5 s; wp-login.php 200 in 1.7 s (no overload seen at this moment).
+- WebP check on 5 sample JPEG uploads (2026/05 and 2026/11): no .webp files exist (404 on `file.jpg.webp`), and Accept: image/webp returns the original JPEG. Local WebP is not serving WebP for these files.
+- Not changed: no plugin updates, no Redis enablement, no Rank Math removal, no Smush changes. These need wp-admin (or Chrome) and user approval.
