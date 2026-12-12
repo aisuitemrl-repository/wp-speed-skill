@@ -296,3 +296,10 @@ Entry format:
 - google-listings-and-ads 3.12.0 is active. Merchant Center connection status not checked.
 - Sitelinks are chosen by Google; not controlled by Yoast.
 - Not changed.
+
+## 2026-12-12 — Product schema check on product pages (read-only)
+- Checked 3 live product URLs (from the REST list): no "@type":"Product" in JSON-LD and no microdata itemtype for Product on any of them.
+- Output present on product pages: Organization, WebSite, WebPage, BreadcrumbList, ImageObject, SearchAction. Source appears to be Yoast.
+- Price markup exists in HTML (woocommerce-Price classes), so prices are in the page but not in schema.
+- Plugins active that could affect schema: woocommerce 11.2.3, b2bking 4.7.10 (wholesale, has a price-table feature), facebook-for-woocommerce 3.7.9, webappick woo-feed 8.0.32. No Yoast WooCommerce add-on is installed.
+- Cause not confirmed. Next: find which plugin/theme removes or blocks Product schema (B2BKing and XStore are the likely candidates).
