@@ -219,3 +219,17 @@ Entry format:
 - No further retries, to avoid adding load.
 
 **Pending (user):** activate Rank Math free in wp-admin and copy any error message; otherwise ask Nestify for the PHP error log. Then draft and approve homepage title and description before setting them.
+
+---
+
+## 2026-12-12 · philipsaccessories.in · hosting changed: Nestify → Cloudways
+
+**Reported by user:** the site is no longer on Nestify; it's now on Cloudways.
+
+**Impact:**
+- Nestify-specific steps in the skill are no longer valid for this site: Nestify panel settings, Nestify CDN (`nestify-cdn-cache` header), Nestify support requests for loopback and Smush, and Nestify's Redis prefix setup.
+- The earlier Smush loopback fix came from Nestify, and so did the overload context. The Cloudways environment is unverified.
+- Rank Math activation fails with "fatal error" on the current host. PHP version and memory limit on Cloudways are not yet known.
+- Server header observed from Claude: `cloudflare` (the CDN in front of the site).
+
+**Pending (user):** Site Health > Info > Server (PHP version, memory limit). Cloudways console for the application's PHP version and error logs.
