@@ -348,3 +348,11 @@ Entry format:
 - Server responses: Cloudflare in front (Cf-Ray present, cache DYNAMIC). No X-Robots-Tag on child sitemaps was checked for all 12 (only on sitemap_index.xml).
 - Test does not prove Google's IPs are allowed. Cloudflare can block verified bot IPs or rate-limit them even when user agent tests pass.
 - Next: resubmit once, wait 24-48h. If still failing, check Cloudflare security events for blocked Googlebot requests (needs Cloudflare account access).
+
+## 2026-12-13 — Cloudflare check for sitemap fetch failures (user read via Chrome, read-only)
+- Googlebot (user agent match, last 7 days): 2 Block events (2026-12-08 France, 2026-12-10 US) by Cloudflare Managed Free Ruleset, "Wordpress - Broken Access Control, File Inclusion". All other Googlebot events: Skip (reached origin).
+- No Googlebot challenge or rate-limit events. Googlebot identified by user agent only; not verified by IP.
+- Other blocks: mostly 93.123.109.105 (NL) on the same managed rule, not Googlebot.
+- Custom rules: "Allow Meta, Google & Payment Webhooks" (order 1), "Challenge Scraper Query Floods" (order 2). Rate limiting 0 of 1 used. Bot Fight Mode off. AI Labyrinth off. Enabled state of each custom rule not confirmed.
+- Conclusion: Cloudflare blocks do not explain "Couldn't fetch" on all 12 child sitemaps. Nothing changed in Cloudflare.
+- Next: resubmit sitemap_index.xml, recheck in 24-48h. If still failing, check Crawl stats for failed Googlebot requests.
