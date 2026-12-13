@@ -356,3 +356,9 @@ Entry format:
 - Custom rules: "Allow Meta, Google & Payment Webhooks" (order 1), "Challenge Scraper Query Floods" (order 2). Rate limiting 0 of 1 used. Bot Fight Mode off. AI Labyrinth off. Enabled state of each custom rule not confirmed.
 - Conclusion: Cloudflare blocks do not explain "Couldn't fetch" on all 12 child sitemaps. Nothing changed in Cloudflare.
 - Next: resubmit sitemap_index.xml, recheck in 24-48h. If still failing, check Crawl stats for failed Googlebot requests.
+
+## 2026-12-13 — Sitemap resolved in Search Console
+- sitemap_index.xml: Status Success, Last read Dec 13 2026, Discovered pages 165 (was 0 earlier today).
+- Child sitemaps were "Couldn't fetch" in the earlier read; they now feed into the 165 total. Individual child counts not re-read.
+- Old /sitemap.xml row (Apr 2025) remains; URL 301-redirects to /sitemap_index.xml. Cannot be removed in Search Console; harmless.
+- Next: watch Pages report for indexing progress over the next few weeks.
