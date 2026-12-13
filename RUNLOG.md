@@ -341,3 +341,10 @@ Entry format:
 - Child sitemaps have URLs: post 12, page 17, product 74 (includes /shop/ and /product/offer/). product-sitemap.xml has 71 image entries.
 - Search Console showed "couldn't fetch", then "not shown fetched" with 0 discovered pages. Files are reachable from here, so this points to Search Console processing lag or the wrong property. To check: confirm the property is https://philipsaccessories.in/ (URL prefix) and resubmit sitemap_index.xml.
 - Sitemap response carries X-Robots-Tag: noindex, follow. This is normal for Yoast sitemaps. Homepage and product pages do not carry it.
+
+## 2026-12-13 — Child sitemap fetch check (Search Console shows "Couldn't fetch" on all 12)
+- Search Console (user read): sitemap_index.xml processed successfully, last read 12/13/26. All 12 child sitemaps: Couldn't fetch, 0 discovered URLs.
+- Child URLs tested from here (plain and Googlebot user agent): all 12 return 200 text/xml. Covered: author, brand, category, etheme_mega_menus, etheme_slides, page, post, product, product_brand, product_cat, product_tag, staticblocks.
+- Server responses: Cloudflare in front (Cf-Ray present, cache DYNAMIC). No X-Robots-Tag on child sitemaps was checked for all 12 (only on sitemap_index.xml).
+- Test does not prove Google's IPs are allowed. Cloudflare can block verified bot IPs or rate-limit them even when user agent tests pass.
+- Next: resubmit once, wait 24-48h. If still failing, check Cloudflare security events for blocked Googlebot requests (needs Cloudflare account access).
