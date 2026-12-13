@@ -335,3 +335,9 @@ Entry format:
 - Conclusion: neither setting explains the missing Product schema. Yoast's page-type setting affects the WebPage node only.
 - Likely cause: a plugin filter removing WooCommerce Product JSON-LD. Candidates: facebook-for-woocommerce 3.7.9, google-listings-and-ads 3.12.0, woocommerce-google-analytics-integration 2.5.1, webappick woo-feed 8.0.32 / pro 8.0.21.
 - Not changed. Next step needs approval: test on a Cloudways clone or staging, one candidate plugin at a time.
+
+## 2026-12-13 — Search Console sitemap check (read-only)
+- sitemap_index.xml: HTTP 200, lists post, page, product (and other) sitemaps. Also 200 to a Googlebot user agent. robots.txt points to it.
+- Child sitemaps have URLs: post 12, page 17, product 74 (includes /shop/ and /product/offer/). product-sitemap.xml has 71 image entries.
+- Search Console showed "couldn't fetch", then "not shown fetched" with 0 discovered pages. Files are reachable from here, so this points to Search Console processing lag or the wrong property. To check: confirm the property is https://philipsaccessories.in/ (URL prefix) and resubmit sitemap_index.xml.
+- Sitemap response carries X-Robots-Tag: noindex, follow. This is normal for Yoast sitemaps. Homepage and product pages do not carry it.
