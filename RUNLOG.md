@@ -362,3 +362,11 @@ Entry format:
 - Child sitemaps were "Couldn't fetch" in the earlier read; they now feed into the 165 total. Individual child counts not re-read.
 - Old /sitemap.xml row (Apr 2025) remains; URL 301-redirects to /sitemap_index.xml. Cannot be removed in Search Console; harmless.
 - Next: watch Pages report for indexing progress over the next few weeks.
+
+## 2026-12-14 — Speed check: Lighthouse mobile + direct TTFB (read-only)
+- Homepage mobile: score 63. FCP 4.8 s, LCP 5.2 s, Speed Index 9.6 s, TBT 0 ms, CLS 0. Root document 3,380 ms. Total page weight 6,747 KiB. Main-thread work 7.3 s (Style & Layout 2.9 s, Other 3.3 s). Unused CSS est. 140 KiB.
+- Product page mobile: score 64. FCP 4.2 s, LCP 5.2 s, Speed Index 8.8 s. Root document 3,120 ms. Page weight 726 KiB. Main-thread 6.2 s (Style & Layout 1.7 s). Unused CSS est. 137 KiB.
+- Direct TTFB from this container (3 samples, homepage): 2.7-3.4 s. Cloudflare cache status DYNAMIC (page not cached at the edge).
+- Causes (ranked): (1) server response 2.7-3.4 s before any paint, (2) style/layout and unused CSS ~140 KiB, (3) homepage image weight 6.7 MB.
+- Lighthouse: 3 third-party hosts were blocked by the sandbox proxy (android.clients.google.com, mrlightglobal.in, static.cloudflareinsights.com). Affects those scripts only.
+- Not changed.
